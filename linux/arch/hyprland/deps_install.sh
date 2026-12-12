@@ -5,7 +5,7 @@ set -euo pipefail
 # Run as a normal user with sudo access: paru must not be run as root.
 
 # Basic tools
-sudo pacman -S --needed --noconfirm vi vim bat git ddcutil
+sudo pacman -S --needed --noconfirm vi vim bat git ddcutil bc
 
 # paru is available from the EndeavourOS repository on this system.
 if ! command -v paru >/dev/null 2>&1; then

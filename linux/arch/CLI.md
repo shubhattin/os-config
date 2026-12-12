@@ -29,7 +29,7 @@ sudo nmcli connection up "<name>"
 
 ```bash
 sudo pacman -Syyu # force fetch
-sudo pacman -S base-devel gdb cmake readline unzip zip man-pages p7zip wget curl git htop btop inxi fastfetch util-linux tree bat lf fzf pacman-contrib mkinitcpio
+sudo pacman -S base-devel gdb cmake readline unzip zip man-pages p7zip wget curl git htop btop inxi fastfetch util-linux tree bat lf fzf pacman-contrib mkinitcpio bc
 sudo pacman -S brightnessctl
 # brightnessctl set +2%
 # brightnessctl set 5%-
